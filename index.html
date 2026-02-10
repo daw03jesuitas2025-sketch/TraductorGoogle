@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traductor Google</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <h1>Google Traductor</h1>
+
+    <section id="selector">
+        <select id="idioma-original">
+            <option value="auto">Detectar idioma(español)</option>
+            <option value="es">Español</option>
+            <option value="en">Inglés</option>
+            <option value="fr">Francés</option>
+        </select>
+        <select id="idioma-traducido">
+            <option value="en">Inglés</option>
+            <option value="es">Español</option>
+            <option value="fr">Francés</option>
+        </select>
+    </section>
+    <br><br>
+    <section>
+        <textarea id="texto-original" rows="10" placeholder="Introduce el texto"></textarea>
+        <textarea id="texto-traducido" rows="10" placeholder="Traducción" readonly></textarea>
+    </section>
+        <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
